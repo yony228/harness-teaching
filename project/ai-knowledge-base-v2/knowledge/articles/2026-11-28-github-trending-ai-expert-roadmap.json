@@ -1,0 +1,24 @@
+{
+  "id": "gith-20261128-020",
+  "title": "AI专家学习路线图：从入门到精通的全栈指南",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/AMAI-GmbH/AI-Expert-Roadmap",
+  "summary": "该项目提供了一份结构化的2022年人工智能专家成长路线图，涵盖数据分析、数据科学、机器学习、深度学习、神经网络等核心领域，并配套学习计划。凭借超过3.1万星标，它已成为初学者和进阶者规划AI学习路径的高价值参考资源，帮助学习者系统掌握从基础到前沿的知识体系。",
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "score": 8,
+  "status": "draft",
+  "audience": "beginner",
+  "created_at": "2026-11-28T16:33:23Z",
+  "updated_at": "2026-11-28T16:33:23Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 31368,
+    "original_name": "AMAI-GmbH/AI-Expert-Roadmap",
+    "language": "JavaScript",
+    "highlights": []
+  }
+}
