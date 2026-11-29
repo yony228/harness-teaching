@@ -1,0 +1,26 @@
+{
+  "id": "gith-20261129-007",
+  "title": "开源AI渗透测试工具Strix：自动发现并修复应用漏洞",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/usestrix/strix",
+  "summary": "Strix是一款开源的AI渗透测试工具，利用智能代理技术自动化发现和修复应用程序中的安全漏洞。它结合LLM与安全测试能力，支持AI黑客、红队测试、漏洞赏金和CTF工具等场景，帮助开发者和安全团队实现安全自动化，提升代码质量与防御能力。项目以Python实现，获得超7.8万星标，属于AI安全领域的高关注度工具。",
+  "tags": [
+    "agent",
+    "security",
+    "tool-use",
+    "llm",
+    "evaluation"
+  ],
+  "score": 8,
+  "status": "draft",
+  "audience": "intermediate",
+  "created_at": "2026-11-29T16:40:11Z",
+  "updated_at": "2026-11-29T16:40:11Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 78240,
+    "original_name": "usestrix/strix",
+    "language": "Python",
+    "highlights": []
+  }
+}

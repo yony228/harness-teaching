@@ -1,0 +1,23 @@
+{
+  "id": "gith-20261129-016",
+  "title": "spaCy：工业级Python自然语言处理库",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/explosion/spaCy",
+  "summary": "spaCy是Python生态中广受欢迎的自然语言处理库，具备高性能的文本处理能力，支持分词、命名实体识别、词性标注、文本分类、实体链接等任务。基于Cython优化，兼顾速度与准确率，适用于生产环境，拥有超过34000星标，是NLP领域的工业级解决方案。",
+  "tags": [
+    "evaluation",
+    "deployment"
+  ],
+  "score": 8,
+  "status": "draft",
+  "audience": "intermediate",
+  "created_at": "2026-11-29T16:40:11Z",
+  "updated_at": "2026-11-29T16:40:11Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 34098,
+    "original_name": "explosion/spaCy",
+    "language": "Python",
+    "highlights": []
+  }
+}
