@@ -1,0 +1,25 @@
+{
+  "id": "gith-20261130-003",
+  "title": "Claude-Mem：跨会话持久化AI智能体记忆引擎",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/thedotmack/claude-mem",
+  "summary": "该项目为AI智能体提供跨会话持久上下文能力，能捕获智能体在会话中的所有操作，利用AI压缩后注入未来会话的相关上下文。支持Claude Code、Codex、Gemini、Copilot等多种智能体，集成ChromaDB、SQLite、嵌入检索等技术，实现长期记忆与RAG式上下文管理，解决智能体无状态遗忘问题。",
+  "tags": [
+    "agent",
+    "rag",
+    "llm",
+    "tool-use"
+  ],
+  "score": 9,
+  "status": "draft",
+  "audience": "advanced",
+  "created_at": "2026-11-30T20:43:09Z",
+  "updated_at": "2026-11-30T20:43:09Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 120867,
+    "original_name": "thedotmack/claude-mem",
+    "language": "TypeScript",
+    "highlights": []
+  }
+}
