@@ -1,0 +1,25 @@
+{
+  "id": "gith-20261202-007",
+  "title": "跨平台AI话题调研与摘要生成技能",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/mvanhorn/last30days-skill",
+  "summary": "该项目是一个Python编写的AI agent技能，能够自动在Reddit、X、YouTube、Hacker News、Polymarket及网页等多个平台检索任意话题，并将收集到的信息综合成有依据的摘要。它结合了多源数据采集、自然语言处理与自动化流程，适用于舆情分析、趋势研究和开放情报收集，体现了agent工具调用与LLM推理的实用结合。",
+  "tags": [
+    "agent",
+    "tool-use",
+    "llm",
+    "rag"
+  ],
+  "score": 8,
+  "status": "draft",
+  "audience": "intermediate",
+  "created_at": "2026-12-02T05:17:46Z",
+  "updated_at": "2026-12-02T05:17:46Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 79074,
+    "original_name": "mvanhorn/last30days-skill",
+    "language": "Python",
+    "highlights": []
+  }
+}

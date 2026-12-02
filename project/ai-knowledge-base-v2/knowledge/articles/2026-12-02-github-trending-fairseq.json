@@ -1,0 +1,25 @@
+{
+  "id": "gith-20261202-017",
+  "title": "Fairseq：Facebook开源的序列到序列建模工具包",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/facebookresearch/fairseq",
+  "summary": "Fairseq是Facebook AI Research用Python编写的序列到序列建模工具包，基于PyTorch实现，支持机器翻译、文本生成、语音识别等多种序列任务。它提供丰富的预训练模型、高效的训练与推理流程，并支持分布式训练，是NLP研究与工业应用的重要基础设施，社区活跃、星标超3.2万。",
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "audio",
+    "reasoning"
+  ],
+  "score": 8,
+  "status": "draft",
+  "audience": "intermediate",
+  "created_at": "2026-12-02T05:17:46Z",
+  "updated_at": "2026-12-02T05:17:46Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 32209,
+    "original_name": "facebookresearch/fairseq",
+    "language": "Python",
+    "highlights": []
+  }
+}
