@@ -1,0 +1,25 @@
+{
+  "id": "gith-20261203-013",
+  "title": "Kong：面向AI与API的统一网关平台",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/Kong/kong",
+  "summary": "Kong 是一个云原生、高性能的 API 与 AI 网关，基于 Lua 构建，支持 Kubernetes Ingress Controller、反向代理与微服务管理。它新增了 LLM 网关与 MCP 网关能力，可代理 OpenAI 等模型请求，统一管理 AI 流量的路由、鉴权、限流与可观测性，是企业落地 AI 应用与 API 治理的关键基础设施。",
+  "tags": [
+    "llm",
+    "mcp",
+    "deployment",
+    "security"
+  ],
+  "score": 8,
+  "status": "draft",
+  "audience": "intermediate",
+  "created_at": "2026-12-03T09:42:19Z",
+  "updated_at": "2026-12-03T09:42:19Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 44440,
+    "original_name": "Kong/kong",
+    "language": "Lua",
+    "highlights": []
+  }
+}
