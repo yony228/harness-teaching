@@ -1,0 +1,23 @@
+{
+  "id": "gith-20261204-009",
+  "title": "两小时从零训练64M大模型的极简教程",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/jingyaogong/minimind",
+  "summary": "该项目提供了一套完整且极简的流程，帮助开发者在约两小时内从零开始训练一个64M参数的大语言模型。内容涵盖数据准备、模型架构、训练脚本与推理部署，适合作为LLM入门实践项目，以极低门槛展示大模型训练全流程，兼具教学性与可复现性。",
+  "tags": [
+    "llm",
+    "fine-tuning"
+  ],
+  "score": 8,
+  "status": "draft",
+  "audience": "beginner",
+  "created_at": "2026-12-04T16:35:22Z",
+  "updated_at": "2026-12-04T16:35:22Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 75564,
+    "original_name": "jingyaogong/minimind",
+    "language": "Python",
+    "highlights": []
+  }
+}
