@@ -1,0 +1,26 @@
+{
+  "id": "gith-20261205-001",
+  "title": "AutoGPT：让AI代理团队自动完成研究与运营任务",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/Significant-Gravitas/AutoGPT",
+  "summary": "AutoGPT是拥有近19万星标的开源AI代理项目，为用户提供研究、内容、销售和运营等场景的AI专家团队。它支持托管平台使用，也支持在自己的基础设施和模型权限下自托管部署，兼容GPT、Claude、Llama等多种LLM，并具备MCP客户端、无代码构建和工作流自动化能力。",
+  "tags": [
+    "agent",
+    "mcp",
+    "llm",
+    "multi-agent",
+    "deployment"
+  ],
+  "score": 9,
+  "status": "draft",
+  "audience": "intermediate",
+  "created_at": "2026-12-05T16:45:15Z",
+  "updated_at": "2026-12-05T16:45:15Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 188288,
+    "original_name": "Significant-Gravitas/AutoGPT",
+    "language": "Python",
+    "highlights": []
+  }
+}
