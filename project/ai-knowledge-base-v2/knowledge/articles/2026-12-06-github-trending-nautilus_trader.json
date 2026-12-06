@@ -1,0 +1,22 @@
+{
+  "id": "gith-20261206-019",
+  "title": "Rust原生高性能事件驱动交易引擎",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/nautechsystems/nautilus_trader",
+  "summary": "Nautilus Trader是一个生产级Rust原生交易引擎，采用确定性事件驱动架构，支持算法交易、加密、股票、外汇、期货、期权等多资产类别。它结合Python的灵活性与Rust的性能，适用于机器学习驱动的交易策略、回测与实盘部署，星标超过3.2万，社区活跃。",
+  "tags": [
+    "deployment"
+  ],
+  "score": 8,
+  "status": "draft",
+  "audience": "advanced",
+  "created_at": "2026-12-06T16:45:22Z",
+  "updated_at": "2026-12-06T16:45:22Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 32087,
+    "original_name": "nautechsystems/nautilus_trader",
+    "language": "Rust",
+    "highlights": []
+  }
+}
