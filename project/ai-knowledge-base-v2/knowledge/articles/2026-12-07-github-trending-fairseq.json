@@ -1,0 +1,23 @@
+{
+  "id": "gith-20261207-018",
+  "title": "FAIRseq：Facebook开源的序列到序列建模工具包",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/facebookresearch/fairseq",
+  "summary": "FAIRseq是Facebook AI研究院用Python编写的序列到序列建模工具包，基于PyTorch实现，支持机器翻译、语言建模、文本生成等任务。它提供了高效的训练和推理能力，包含多种预训练模型和可扩展的架构，广泛应用于学术研究和工业界。该项目星标超过3.2万，是自然语言处理领域的重要开源工具。",
+  "tags": [
+    "llm",
+    "fine-tuning"
+  ],
+  "score": 9,
+  "status": "draft",
+  "audience": "intermediate",
+  "created_at": "2026-12-07T21:17:37Z",
+  "updated_at": "2026-12-07T21:17:37Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 32206,
+    "original_name": "facebookresearch/fairseq",
+    "language": "Python",
+    "highlights": []
+  }
+}

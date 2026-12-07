@@ -1,0 +1,24 @@
+{
+  "id": "gith-20261207-002",
+  "title": "开源社区提示词分享与自托管平台",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/f/prompts.chat",
+  "summary": "该项目是知名的 Awesome ChatGPT Prompts 的演进版本，提供社区驱动的提示词分享、发现和收集功能。采用 Next.js 与 MDX 构建，完全开源且支持自托管，让组织能够在完全私密的环境中部署使用。涵盖 ChatGPT、Claude、Gemini 等主流 LLM 的提示词工程实践，星标超过 17 万，是提示词工程领域的重要参考资源。",
+  "tags": [
+    "prompt-engineering",
+    "llm",
+    "deployment"
+  ],
+  "score": 8,
+  "status": "draft",
+  "audience": "beginner",
+  "created_at": "2026-12-07T21:17:37Z",
+  "updated_at": "2026-12-07T21:17:37Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 179426,
+    "original_name": "f/prompts.chat",
+    "language": "MDX",
+    "highlights": []
+  }
+}
