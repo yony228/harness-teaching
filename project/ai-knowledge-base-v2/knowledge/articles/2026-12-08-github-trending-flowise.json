@@ -1,0 +1,26 @@
+{
+  "id": "gith-20261208-011",
+  "title": "Flowise：可视化构建AI智能体与工作流",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/FlowiseAI/Flowise",
+  "summary": "Flowise是一个基于TypeScript的开源低代码平台，支持通过拖拽界面可视化构建AI Agents和工作流。它深度集成LangChain，兼容OpenAI、RAG、多智能体系统等能力，让开发者与业务人员无需编写大量代码即可快速搭建聊天机器人、自动化流程和智能体应用，大幅降低AI应用开发门槛。",
+  "tags": [
+    "agent",
+    "rag",
+    "llm",
+    "multi-agent",
+    "prompt-engineering"
+  ],
+  "score": 8,
+  "status": "draft",
+  "audience": "beginner",
+  "created_at": "2026-12-08T19:57:50Z",
+  "updated_at": "2026-12-08T19:57:50Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 55606,
+    "original_name": "FlowiseAI/Flowise",
+    "language": "TypeScript",
+    "highlights": []
+  }
+}
