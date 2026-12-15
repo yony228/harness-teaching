@@ -1,0 +1,26 @@
+{
+  "id": "gith-20261215-001",
+  "title": "AutoGPT：多智能体协作与自动化工作流平台",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/Significant-Gravitas/AutoGPT",
+  "summary": "AutoGPT提供一支由AI专家组成的团队，覆盖研究、内容、销售和运营等场景。支持托管平台或自托管部署，兼容多种模型访问。核心特色包括多智能体协作、自主代理运行、工作流自动化，并支持MCP客户端协议，定位为n8n的开源替代方案，提供无代码构建AI代理的能力，适合快速搭建自动化AI工作流。",
+  "tags": [
+    "agent",
+    "multi-agent",
+    "llm",
+    "tool-use",
+    "deployment"
+  ],
+  "score": 8,
+  "status": "draft",
+  "audience": "intermediate",
+  "created_at": "2026-12-15T04:20:44Z",
+  "updated_at": "2026-12-15T04:20:44Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 188519,
+    "original_name": "Significant-Gravitas/AutoGPT",
+    "language": "Python",
+    "highlights": []
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "gith-20261215-020",
+  "title": "PyTorch Lightning：跨规模AI模型训练框架",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/Lightning-AI/pytorch-lightning",
+  "summary": "PyTorch Lightning是一个轻量级PyTorch深度学习框架，支持在单GPU到上万GPU集群上无缝预训练和微调任意规模AI模型，无需修改代码即可实现分布式训练，大幅简化深度学习工程化流程，是AI研究与开发的重要基础设施工具。",
+  "tags": [
+    "deployment"
+  ],
+  "score": 7,
+  "status": "draft",
+  "audience": "intermediate",
+  "created_at": "2026-12-15T04:20:44Z",
+  "updated_at": "2026-12-15T04:20:44Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 31516,
+    "original_name": "Lightning-AI/pytorch-lightning",
+    "language": "Python",
+    "highlights": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "gith-20261215-014",
+  "title": "Vane：开源自托管AI搜索引擎应答引擎",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/ItzCrazyKns/Vane",
+  "summary": "Vane是一个基于TypeScript构建的开源AI搜索引擎，结合SearXNG元搜索与RAG技术，将实时网络检索与大语言模型推理相结合，提供带引用来源的智能问答能力。项目支持自托管部署，集成ai-agents架构，可作为Perplexica的继任方案，专注于隐私可控的AI搜索体验，具备较高的社区热度与工程实用价值。",
+  "tags": [
+    "rag",
+    "llm",
+    "agent",
+    "tool-use",
+    "deployment"
+  ],
+  "score": 8,
+  "status": "draft",
+  "audience": "intermediate",
+  "created_at": "2026-12-15T04:20:44Z",
+  "updated_at": "2026-12-15T04:20:44Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 38533,
+    "original_name": "ItzCrazyKns/Vane",
+    "language": "TypeScript",
+    "highlights": []
+  }
+}

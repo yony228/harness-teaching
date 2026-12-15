@@ -1,0 +1,246 @@
+{
+  "source": "pipeline",
+  "collected_at": "2026-12-15T04:20:44Z",
+  "items": [
+    {
+      "name": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "summary": "AutoGPT提供一支由AI专家组成的团队，覆盖研究、内容、销售和运营等场景。支持托管平台或自托管部署，兼容多种模型访问。核心特色包括多智能体协作、自主代理运行、工作流自动化，并支持MCP客户端协议，定位为n8n的开源替代方案，提供无代码构建AI代理的能力，适合快速搭建自动化AI工作流。",
+      "stars": 188519,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "multi-agent",
+        "llm",
+        "tool-use",
+        "deployment"
+      ]
+    },
+    {
+      "name": "f/prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "summary": "prompts.chat（原Awesome ChatGPT Prompts）是一个免费开源的提示词社区平台，支持用户分享、发现和收藏各类LLM提示词。项目涵盖ChatGPT、Claude、Gemini、GPT-4等主流模型，基于Next.js和TypeScript构建，支持组织自托管以实现完全隐私保护。拥有超过18万星标，是提示工程领域最具影响力的资源集合之一，适合各类用户学习和参考提示词设计。",
+      "stars": 180053,
+      "language": "MDX",
+      "topics": [
+        "prompt-engineering",
+        "llm"
+      ]
+    },
+    {
+      "name": "thedotmack/claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "summary": "该项目为Claude Code、OpenClaw、Codex、Gemini等代理提供跨会话持久化上下文能力：自动捕获代理会话中的所有行为，利用AI进行压缩与向量化存储（支持ChromaDB、SQLite等），并在后续会话中注入相关历史上下文，实现长期记忆与RAG检索。技术上结合embedding、记忆引擎与插件化架构，显著提升多轮任务连续性与上下文复用效率。",
+      "stars": 122943,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "rag",
+        "llm",
+        "tool-use"
+      ]
+    },
+    {
+      "name": "rasbt/LLMs-from-scratch",
+      "url": "https://github.com/rasbt/LLMs-from-scratch",
+      "summary": "该项目是一套完整的从零构建类ChatGPT大语言模型的教程，使用PyTorch逐步实现Transformer架构、注意力机制、分词器、预训练、指令微调和微调等核心环节。内容覆盖GPT模型全流程开发，配套Jupyter Notebook代码，适合系统学习LLM底层原理与实现细节，兼具教学性与工程实践价值。",
+      "stars": 109993,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "llm",
+        "fine-tuning",
+        "code-generation"
+      ]
+    },
+    {
+      "name": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "summary": "Deep-Live-Cam 是一个基于 Python 的实时换脸与视频深度伪造开源项目，仅需单张人脸图片即可实现实时摄像头换脸或一键视频深度伪造。项目基于 GAN 技术，支持实时人脸替换、虚假摄像头等功能，星标数接近 10 万，是目前最受欢迎的 deepfake 工具之一，适用于视觉合成与实时视频处理场景，但需注意其潜在的滥用与伦理安全风险。",
+      "stars": 99539,
+      "language": "Python",
+      "topics": [
+        "vision",
+        "security"
+      ]
+    },
+    {
+      "name": "OpenHands/OpenHands",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "summary": "OpenHands是一个基于LLM的AI驱动开发智能体，支持ChatGPT、Claude等多种大模型，提供CLI和交互式聊天界面，可自动完成代码生成、软件开发和开发者工具集成等任务。项目采用TypeScript实现，具备较强的工具调用与自主编码能力，拥有近十万星标，是当前较受关注的AI编码助手开源项目。",
+      "stars": 95560,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "llm",
+        "code-generation",
+        "tool-use"
+      ]
+    },
+    {
+      "name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "summary": "该项目是一个AI agent技能，能够跨Reddit、X、YouTube、TikTok、Hacker News、Polymarket等15个以上社交与数据源进行主题研究。以Python实现，定位为agentic社交搜索引擎，支持自动化信息检索与OSINT场景，适合结合LLM进行多源数据聚合与工具调用。",
+      "stars": 84509,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "tool-use",
+        "llm",
+        "automation"
+      ]
+    },
+    {
+      "name": "usestrix/strix",
+      "url": "https://github.com/usestrix/strix",
+      "summary": "Strix是一个开源AI渗透测试工具，利用自主AI代理模拟黑客攻击行为，自动发现并修复Web应用和代码中的安全漏洞。它支持多代理协作、LLM驱动的安全推理和自动化红队测试，适用于漏洞赏金、CTF竞赛和安全审计场景。该项目在GitHub获得超过8万星标，展示了AI在 offensive security（攻击性安全）领域的实际应用价值，但属于普通技术分享而非突破性创新。",
+      "stars": 80487,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "multi-agent",
+        "llm",
+        "security",
+        "tool-use"
+      ]
+    },
+    {
+      "name": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "summary": "该项目提供了一个极简实现，展示如何在两小时内从零训练一个64M参数的大语言模型。包含完整的训练流程、数据处理、模型架构和推理代码，适合学习和理解LLM训练的核心原理。项目结构清晰、代码简洁，降低了入门门槛，是目前GitHub上最受欢迎的大模型教学项目之一。",
+      "stars": 76984,
+      "language": "Python",
+      "topics": [
+        "llm",
+        "fine-tuning"
+      ]
+    },
+    {
+      "name": "microsoft/AI-For-Beginners",
+      "url": "https://github.com/microsoft/AI-For-Beginners",
+      "summary": "微软开源的AI入门课程，包含12周24节Jupyter Notebook课程，覆盖机器学习基础、深度学习、CNN、RNN、GAN、NLP和计算机视觉等核心主题。面向所有学习者设计，内容丰富系统，配有实践代码和理论讲解，是AI初学者系统学习的优质资源，已获7万余星标认可。",
+      "stars": 71844,
+      "language": "Jupyter Notebook",
+      "topics": [
+        "vision"
+      ]
+    },
+    {
+      "name": "FlowiseAI/Flowise",
+      "url": "https://github.com/FlowiseAI/Flowise",
+      "summary": "Flowise是一个基于TypeScript的低代码/无代码平台，通过可视化拖拽界面构建AI Agent、多智能体系统和工作流自动化。它深度集成LangChain，支持LLM调用、RAG、聊天机器人等场景，降低了AI应用开发门槛，适合快速原型设计与部署，GitHub星标超过5.5万，社区活跃度高。",
+      "stars": 55615,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "rag",
+        "llm",
+        "multi-agent",
+        "tool-use"
+      ]
+    },
+    {
+      "name": "LibreChat-AI/LibreChat",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "summary": "LibreChat是TypeScript构建的开源自托管AI平台，统一接入OpenAI、Claude、Gemini、DeepSeek及本地模型。内置Agents与子代理、MCP客户端、技能与制品、代码解释器、联网搜索、记忆与项目、定时对话、多模态聊天、语音与图像生成，并提供安全的多人访问能力，适合团队私有化部署。",
+      "stars": 48224,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "mcp",
+        "llm",
+        "multi-agent",
+        "rag",
+        "deployment"
+      ]
+    },
+    {
+      "name": "Kong/kong",
+      "url": "https://github.com/Kong/kong",
+      "summary": "Kong是一个云原生API和AI网关，支持API管理、微服务、Kubernetes入口控制，并扩展至LLM网关、MCP网关和OpenAI代理。采用Lua语言开发，拥有44k+星标，涵盖DevOps、Serverless等场景，提供反向代理与AI流量治理能力，适合构建现代API与AI基础设施。",
+      "stars": 44484,
+      "language": "Lua",
+      "topics": [
+        "llm",
+        "mcp",
+        "deployment",
+        "security"
+      ]
+    },
+    {
+      "name": "ItzCrazyKns/Vane",
+      "url": "https://github.com/ItzCrazyKns/Vane",
+      "summary": "Vane是一个基于TypeScript构建的开源AI搜索引擎，结合SearXNG元搜索与RAG技术，将实时网络检索与大语言模型推理相结合，提供带引用来源的智能问答能力。项目支持自托管部署，集成ai-agents架构，可作为Perplexica的继任方案，专注于隐私可控的AI搜索体验，具备较高的社区热度与工程实用价值。",
+      "stars": 38533,
+      "language": "TypeScript",
+      "topics": [
+        "rag",
+        "llm",
+        "agent",
+        "tool-use",
+        "deployment"
+      ]
+    },
+    {
+      "name": "ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code",
+      "url": "https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code",
+      "summary": "该仓库汇集了500个涵盖人工智能、机器学习、深度学习、计算机视觉和自然语言处理的项目及配套代码，是一个awesome系列资源列表。内容覆盖Python实现、数据科学应用和多个领域项目，适合学习者按主题查找参考实现。项目以资源聚合形式呈现，星标数极高，体现社区认可度。",
+      "stars": 38096,
+      "language": "",
+      "topics": [
+        "vision",
+        "llm"
+      ]
+    },
+    {
+      "name": "XingangPan/DragGAN",
+      "url": "https://github.com/XingangPan/DragGAN",
+      "summary": "DragGAN是SIGGRAPH 2023官方代码，提出了一种通过拖拽点交互式编辑生成图像的方法。用户只需指定起始点和目标点，模型即可在生成对抗网络的特征空间中优化，实现物体姿态、形状、表情等精确操控，无需重新训练。该项目展示了生成模型在图像编辑领域的突破性交互能力，代码开源且影响广泛，GitHub星标超过3.5万。",
+      "stars": 35816,
+      "language": "Python",
+      "topics": [
+        "vision"
+      ]
+    },
+    {
+      "name": "explosion/spaCy",
+      "url": "https://github.com/explosion/spaCy",
+      "summary": "spaCy 是一个基于 Python 的工业级自然语言处理开源库，支持命名实体识别、词性标注、依存句法分析、文本分类等核心 NLP 任务。它采用 Cython 加速实现高性能，内置预训练神经网络模型，支持多语言处理，并提供简洁一致的 API 与可扩展的管道架构，广泛应用于信息抽取、实体链接、文本分析等生产级场景。",
+      "stars": 34148,
+      "language": "Python",
+      "topics": [
+        "evaluation"
+      ]
+    },
+    {
+      "name": "nautechsystems/nautilus_trader",
+      "url": "https://github.com/nautechsystems/nautilus_trader",
+      "summary": "NautilusTrader是一个生产级、Rust原生算法交易引擎，采用确定性事件驱动架构，支持加密货币、股票、外汇、期货、期权及体育博彩等多类市场交易。它结合Python易用性与Rust高性能，集成机器学习与AI能力，提供回测与实盘一体化交易平台，具备高可靠性、低延迟和可复现的事件处理特性。",
+      "stars": 32338,
+      "language": "Rust",
+      "topics": [
+        "deployment"
+      ]
+    },
+    {
+      "name": "facebookresearch/fairseq",
+      "url": "https://github.com/facebookresearch/fairseq",
+      "summary": "fairseq是Facebook AI Research开发的PyTorch序列到序列建模工具包，支持机器翻译、语言模型、文本生成等任务，广泛应用于NLP研究与工业部署。它提供了丰富的预训练模型和高效训练框架，是LLM时代前的重要基础工具，至今仍具参考价值。",
+      "stars": 32200,
+      "language": "Python",
+      "topics": [
+        "llm",
+        "fine-tuning"
+      ]
+    },
+    {
+      "name": "Lightning-AI/pytorch-lightning",
+      "url": "https://github.com/Lightning-AI/pytorch-lightning",
+      "summary": "PyTorch Lightning是一个轻量级PyTorch深度学习框架，支持在单GPU到上万GPU集群上无缝预训练和微调任意规模AI模型，无需修改代码即可实现分布式训练，大幅简化深度学习工程化流程，是AI研究与开发的重要基础设施工具。",
+      "stars": 31516,
+      "language": "Python",
+      "topics": [
+        "deployment"
+      ]
+    }
+  ]
+}
