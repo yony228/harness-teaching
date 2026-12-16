@@ -1,0 +1,23 @@
+{
+  "id": "gith-20261216-022",
+  "title": "开源提示词分享平台Prompt Chat",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/f/prompts.chat",
+  "summary": "prompts.chat是一个开源、可自托管的提示词分享与发现平台，前身为Awesome ChatGPT Prompts，拥有超过18万星标。社区可围绕ChatGPT、Claude、Gemini等主流大模型共享提示词，帮助组织在保护隐私的前提下内部部署与使用，适合各类开发者与提示词工程师参考和学习。",
+  "tags": [
+    "prompt-engineering",
+    "llm"
+  ],
+  "score": 7,
+  "status": "draft",
+  "audience": "beginner",
+  "created_at": "2026-12-16T18:35:51Z",
+  "updated_at": "2026-12-16T18:35:51Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 180151,
+    "original_name": "f/prompts.chat",
+    "language": "MDX",
+    "highlights": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "gith-20261216-026",
+  "title": "OpenHands：AI驱动的软件开发智能体平台",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/OpenHands/OpenHands",
+  "summary": "OpenHands是一个基于TypeScript构建的开源AI开发助手平台，支持接入ChatGPT、Claude等主流LLM，以Agent方式自动化完成代码生成、CLI操作和开发工具调用等任务。项目获得超过9.5万星标，提供CLI与聊天式交互体验，面向开发者工具场景，体现了LLM驱动的代码生成与工具使用能力，是AI辅助软件开发的代表性开源实践。",
+  "tags": [
+    "agent",
+    "llm",
+    "code-generation",
+    "tool-use"
+  ],
+  "score": 8,
+  "status": "draft",
+  "audience": "intermediate",
+  "created_at": "2026-12-16T18:35:51Z",
+  "updated_at": "2026-12-16T18:35:51Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 95682,
+    "original_name": "OpenHands/OpenHands",
+    "language": "TypeScript",
+    "highlights": []
+  }
+}

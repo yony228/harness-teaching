@@ -1,0 +1,24 @@
+{
+  "id": "gith-20261216-030",
+  "title": "微软AI入门教程：12周24课全面学习AI",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/microsoft/AI-For-Beginners",
+  "summary": "微软官方推出的AI入门课程，包含12周24节Jupyter Notebook实战课程，覆盖机器学习、深度学习、CNN、RNN、GAN、NLP和计算机视觉等核心技术。内容体系完整、循序渐进，面向零基础学习者，配有丰富代码示例和练习，是系统学习AI的优质开源资源。",
+  "tags": [
+    "vision",
+    "llm",
+    "fine-tuning"
+  ],
+  "score": 8,
+  "status": "draft",
+  "audience": "beginner",
+  "created_at": "2026-12-16T18:35:51Z",
+  "updated_at": "2026-12-16T18:35:51Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 71933,
+    "original_name": "microsoft/AI-For-Beginners",
+    "language": "Jupyter Notebook",
+    "highlights": []
+  }
+}

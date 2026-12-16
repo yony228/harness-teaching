@@ -1,0 +1,23 @@
+{
+  "id": "gith-20261216-040",
+  "title": "PyTorch Lightning：零代码改动实现大规模分布式训练",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/Lightning-AI/pytorch-lightning",
+  "summary": "PyTorch Lightning 是一个深度学习框架，旨在让研究者无需修改代码即可在单卡或上万张GPU上预训练和微调任意规模的AI模型。它通过封装PyTorch的训练循环、分布式策略和硬件管理，大幅简化了工程复杂度，使模型可以无缝扩展。项目拥有超过3.1万星标，是AI领域广泛使用的工具之一。",
+  "tags": [
+    "fine-tuning",
+    "deployment"
+  ],
+  "score": 8,
+  "status": "draft",
+  "audience": "intermediate",
+  "created_at": "2026-12-16T18:35:51Z",
+  "updated_at": "2026-12-16T18:35:51Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 31524,
+    "original_name": "Lightning-AI/pytorch-lightning",
+    "language": "Python",
+    "highlights": []
+  }
+}
