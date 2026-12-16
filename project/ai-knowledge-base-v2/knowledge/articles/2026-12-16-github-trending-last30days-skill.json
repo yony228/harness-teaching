@@ -1,0 +1,24 @@
+{
+  "id": "gith-20261216-007",
+  "title": "last30days：跨平台社交搜索AI代理技能",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/mvanhorn/last30days-skill",
+  "summary": "该项目是一个AI agent技能，能够在Reddit、X、YouTube、TikTok、HN、Polymarket等15+社交平台上研究任意话题，聚合近期内容。它定位为社交搜索引擎，支持自动化信息检索与OSINT场景，采用Python实现，提供命令行交互方式，适合构建实时舆情分析与内容研究的工作流。",
+  "tags": [
+    "agent",
+    "tool-use",
+    "llm"
+  ],
+  "score": 7,
+  "status": "draft",
+  "audience": "intermediate",
+  "created_at": "2026-12-16T03:23:27Z",
+  "updated_at": "2026-12-16T03:23:27Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 84814,
+    "original_name": "mvanhorn/last30days-skill",
+    "language": "Python",
+    "highlights": []
+  }
+}
