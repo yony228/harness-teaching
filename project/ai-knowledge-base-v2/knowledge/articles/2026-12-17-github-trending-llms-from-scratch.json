@@ -1,0 +1,23 @@
+{
+  "id": "gith-20261217-004",
+  "title": "从零实现ChatGPT式大语言模型教程",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/rasbt/LLMs-from-scratch",
+  "summary": "该项目提供了一套完整的PyTorch教程，手把手教你从零构建类ChatGPT的大语言模型。内容涵盖注意力机制、Transformer架构、分词器、预训练、指令微调等核心环节，配有Jupyter Notebook代码和详细讲解，适合深入理解LLM内部原理。星标超11万，是学习大模型底层实现的高质量资源。",
+  "tags": [
+    "llm",
+    "fine-tuning"
+  ],
+  "score": 9,
+  "status": "draft",
+  "audience": "intermediate",
+  "created_at": "2026-12-17T14:48:39Z",
+  "updated_at": "2026-12-17T14:48:39Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 110110,
+    "original_name": "rasbt/LLMs-from-scratch",
+    "language": "Jupyter Notebook",
+    "highlights": []
+  }
+}
