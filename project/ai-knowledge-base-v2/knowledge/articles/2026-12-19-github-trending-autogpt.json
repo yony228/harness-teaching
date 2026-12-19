@@ -1,0 +1,27 @@
+{
+  "id": "gith-20261219-001",
+  "title": "AutoGPT：开源自主AI智能体与工作流自动化平台",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/Significant-Gravitas/AutoGPT",
+  "summary": "AutoGPT是一个高星标开源项目，提供研究、内容、销售和运营等场景的AI专家团队。支持托管平台或自建基础设施及模型接入，具备自主智能体、工作流自动化、MCP客户端、无代码构建等能力，可视为开源的n8n替代方案，面向AI代理开发与自动化部署。",
+  "tags": [
+    "agent",
+    "multi-agent",
+    "mcp",
+    "llm",
+    "tool-use",
+    "deployment"
+  ],
+  "score": 9,
+  "status": "draft",
+  "audience": "intermediate",
+  "created_at": "2026-12-19T13:46:04Z",
+  "updated_at": "2026-12-19T13:46:04Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 188615,
+    "original_name": "Significant-Gravitas/AutoGPT",
+    "language": "Python",
+    "highlights": []
+  }
+}
