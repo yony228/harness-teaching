@@ -1,0 +1,24 @@
+{
+  "id": "gith-20261221-003",
+  "title": "Claude-mem：跨会话持久化AI Agent记忆引擎",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/thedotmack/claude-mem",
+  "summary": "该项目为AI Agent提供跨会话持久上下文能力，能自动捕获Agent在会话中的所有操作，利用AI压缩后注入未来会话的相关上下文中。支持Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode等多种Agent框架，内置ChromaDB向量检索、SQLite存储、嵌入模型、RAG与长期记忆引擎，兼容mem0、openmemory、supermemory等记忆方案，是面向Agent记忆管理的一站式插件化解决方案。",
+  "tags": [
+    "agent",
+    "rag",
+    "llm"
+  ],
+  "score": 8,
+  "status": "draft",
+  "audience": "intermediate",
+  "created_at": "2026-12-21T17:28:34Z",
+  "updated_at": "2026-12-21T17:28:34Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 123699,
+    "original_name": "thedotmack/claude-mem",
+    "language": "TypeScript",
+    "highlights": []
+  }
+}

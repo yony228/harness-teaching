@@ -1,0 +1,22 @@
+{
+  "id": "gith-20261221-016",
+  "title": "DragGAN官方实现：基于点拖拽的交互式图像编辑",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/XingangPan/DragGAN",
+  "summary": "DragGAN是SIGGRAPH 2023的官方代码，提出了一种通过拖拽控制点来交互式编辑生成图像的新方法。该方法利用生成对抗网络（如StyleGAN）的潜在空间，允许用户指定起始点和目标点，通过优化潜在码使图像内容沿指定方向移动，实现如改变物体姿态、形状、表情等编辑操作。其在图像操作上具有突破性创新，代码开源且广受关注。",
+  "tags": [
+    "vision"
+  ],
+  "score": 9,
+  "status": "draft",
+  "audience": "intermediate",
+  "created_at": "2026-12-21T17:28:34Z",
+  "updated_at": "2026-12-21T17:28:34Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 35804,
+    "original_name": "XingangPan/DragGAN",
+    "language": "Python",
+    "highlights": []
+  }
+}
