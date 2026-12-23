@@ -1,0 +1,22 @@
+{
+  "id": "gith-20261223-005",
+  "title": "Deep-Live-Cam：单图实时换脸与视频深度伪造工具",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/hacksider/Deep-Live-Cam",
+  "summary": "Deep-Live-Cam 是一个基于 Python 的开源项目，仅需单张图片即可实现实时人脸替换和一键视频深度伪造。支持网络摄像头实时换脸、视频深度伪造等功能，基于 GAN 技术，提供实时人脸交换能力，在 GitHub 上获得超过 10 万星标，是 AI 视觉领域的高关注度工具。",
+  "tags": [
+    "vision"
+  ],
+  "score": 8,
+  "status": "draft",
+  "audience": "intermediate",
+  "created_at": "2026-12-23T15:26:30Z",
+  "updated_at": "2026-12-23T15:26:30Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 101290,
+    "original_name": "hacksider/Deep-Live-Cam",
+    "language": "Python",
+    "highlights": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "gith-20261223-007",
+  "title": "Agentic社交搜索引擎技能：跨15+平台研究任意话题",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/mvanhorn/last30days-skill",
+  "summary": "这是一个AI Agent技能，能够跨Reddit、X、YouTube、TikTok、Hacker News、Polymarket等15+社交媒体与信息源进行主题研究，定位为“第一的agentic社交搜索引擎”。它集成Claude Code、Codex、Cursor、MCP server等生态，使用Python实现，面向自动化情报收集与OSINT场景，显著扩展了Agent工具的检索能力边界。",
+  "tags": [
+    "agent",
+    "mcp",
+    "tool-use"
+  ],
+  "score": 8,
+  "status": "draft",
+  "audience": "intermediate",
+  "created_at": "2026-12-23T15:26:30Z",
+  "updated_at": "2026-12-23T15:26:30Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 87002,
+    "original_name": "mvanhorn/last30days-skill",
+    "language": "Python",
+    "highlights": []
+  }
+}
