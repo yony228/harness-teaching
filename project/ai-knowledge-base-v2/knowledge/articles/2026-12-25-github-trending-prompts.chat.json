@@ -1,0 +1,23 @@
+{
+  "id": "gith-20261225-002",
+  "title": "开源社区提示词分享与发现平台",
+  "source_type": "github_trending",
+  "source_url": "https://github.com/f/prompts.chat",
+  "summary": "一个免费开源的社区提示词分享与发现平台，汇集了大量针对ChatGPT、Claude、Gemini等主流大语言模型的优质提示词。项目以MDX构建内容，基于Next.js和TypeScript开发，支持组织自托管以保障隐私。该项目积累了超过18万星标，是提示词工程领域极具影响力的资源库，适合各类用户学习参考。",
+  "tags": [
+    "prompt-engineering",
+    "llm"
+  ],
+  "score": 8,
+  "status": "draft",
+  "audience": "beginner",
+  "created_at": "2026-12-25T15:24:42Z",
+  "updated_at": "2026-12-25T15:24:42Z",
+  "publish_channels": [],
+  "metadata": {
+    "stars": 181484,
+    "original_name": "f/prompts.chat",
+    "language": "MDX",
+    "highlights": []
+  }
+}
